@@ -76,7 +76,7 @@ export class Whisper {
           !token.text.startsWith(" ") &&
           !captions[captions.length - 1].text.endsWith(" ")
         ) {
-          captions[captions.length - 1].text += record.text;
+          captions[captions.length - 1].text += token.text;
           captions[captions.length - 1].endMs = record.offsets.to;
           return;
         }
